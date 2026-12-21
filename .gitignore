@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+mlruns/
+mlflow.db
+*.pkl
+bert_sentiment/
+# Large/real datasets: do NOT commit (license + size). Document the download link in the README instead.
+*.csv
+!sample_data/*.csv
